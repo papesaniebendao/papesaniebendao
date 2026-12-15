@@ -1,34 +1,26 @@
-### Hi, I'm Pape Saniebe Ndao 👋
+# Pape Saniebe Ndao
 
-**Data Scientist & Machine Learning Engineer** · M2 Data Science & Software Engineering @ Université Gaston Berger (Senegal)
+**Data scientist & développeur full stack** · Master en informatique, Université Gaston Berger (Saint-Louis, Sénégal), mention Très Bien
+Disponible immédiatement : stage, CDD, CDI, ou télétravail.
 
-I build end-to-end ML systems — from raw data to production — with a particular focus on explainability and the controlled integration of LLMs. Currently finishing a Master's thesis funded by **IRD** (French National Research Institute for Sustainable Development, UMMISCO joint unit), with a paper accepted at **MLICOM 2026 (Springer LNICST)**.
+Je construis des systèmes de machine learning et des applications web qui vont jusqu'à la mise en service. Mon mémoire, DropGuard, prédit l'abandon des étudiants sur Moodle, explique les causes et recommande des actions. L'article associé a été présenté à **EAI MLICOM 2026** et paraîtra chez Springer.
 
----
+## Projets
 
-#### 📌 Flagship project
+| Projet | Description | Technologies |
+|---|---|---|
+| [DropGuard](https://papesaniebendao.github.io/dropguard.html) | Alerte précoce et recommandation pédagogique pour Moodle (AUC 0,743 sur 10,6 M d'interactions). Code privé, présentation sur mon portfolio. | Python, XGBoost, SHAP, FastAPI, PHP, Docker |
+| [jobplatform](https://github.com/papesaniebendao/jobplatform) | Plateforme de recherche d'emploi pour candidats et recruteurs | Spring Boot, Angular, MySQL |
+| [electionPLateform](https://github.com/papesaniebendao/electionPLateform) | Vote en ligne pour les élections étudiantes | Laravel, PHP |
+| [spacex-data-science-capstone](https://github.com/papesaniebendao/spacex-data-science-capstone) | Prédiction de l'atterrissage du Falcon 9 (IBM Data Science Capstone) | Python, scikit-learn |
+| [NLP](https://github.com/papesaniebendao/NLP) | Classification de textes | Python, notebooks |
 
-**[DropGuard](https://github.com/papesaniebendao/MOOC_Recommandation_Adaptative)** — Prescriptive early-warning and recommendation system for MOOC dropout.
-*10.6M+ interactions · XGBoost (AUC 0.89, F1 0.74) · SHAP explainability · K-Means profiling · 4×4 prescriptive matrix · Llama 3 8B integration with strict ML/LLM decoupling for auditability · FastAPI + Dockerized Moodle plugin.*
+## Compétences
 
-#### 🧰 Stack
+- **Data & IA** : Python, Pandas, NumPy, Scikit-learn, XGBoost, TensorFlow/Keras, SHAP, PySpark
+- **Développement** : Java / Spring Boot, Angular, Laravel / PHP, Flutter, FastAPI, API REST
+- **Bases de données et outils** : MySQL, PostgreSQL, Firebase, Git, Docker
 
-**Data & ML** — Python · Pandas · NumPy · Scikit-learn · XGBoost · TensorFlow/Keras · PySpark · SHAP
-**LLM & NLP** — Llama 3 (production integration) · Embeddings
-**MLOps & Shipping** — FastAPI · Docker · Git · REST APIs · Reproducibility
-**Full-stack (complementary)** — Spring Boot · Angular · Flutter · PostgreSQL · Firebase
+## Contact
 
-#### 🔭 What I'm into
-
-- Explainable and auditable ML systems
-- Controlled integration of generative AI (keeping decisions and natural-language outputs properly decoupled)
-- Shipping research prototypes to production (not just notebooks)
-
-#### 🌍 Based in
-
-Saint-Louis, Senegal · open to M2 internships and PhD opportunities in France (starting Jan–Mar 2027).
-
-#### 📫 Reach me
-
-- Email: ndao.pape-saniebe@ugb.edu.sn
-- LinkedIn: [linkedin.com/in/pape-s-ndao-65069437a](https://www.linkedin.com/in/pape-s-ndao-65069437a/)
+[Portfolio](https://papesaniebendao.github.io) · [LinkedIn](https://www.linkedin.com/in/papesaniebendao) · ndaopapesaniebe3@gmail.com
